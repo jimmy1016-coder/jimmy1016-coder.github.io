@@ -49,11 +49,10 @@ details[open] > summary::after {content:'−'}
 summary:hover {color:#39723d}
 article {padding:22px 0 22px 22px;border-top:1px solid #dce1d5;display:grid;grid-template-columns:142px 1fr;gap:12px}
 .venue {align-self:start;letter-spacing:.035em;padding-top:3px;color:var(--green)}
-h3 {font-size:27px;line-height:1.18;letter-spacing:-.035em}
+article h3 {font-size:clamp(19px,2vw,22px);line-height:1.3;letter-spacing:-.02em}
 article p {color:var(--muted);margin-top:6px;font-size:15px;line-height:1.5}
 .pubnote, article .authors {font-size:13px;color:var(--muted)}
 .pubnote {margin:-10px 0 16px}
-article .title {color:var(--ink)}
 .empty {padding:0 0 20px;color:var(--muted)}
 footer {margin:30px 0 0;padding:22px 0 35px;border-top:1px solid var(--rule);justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
 @media(max-width:780px) {.hero {grid-template-columns:1fr;gap:30px}.art {aspect-ratio:2.6}.intro,.bio {max-width:62ch}}
@@ -81,13 +80,12 @@ footer {margin:30px 0 0;padding:22px 0 35px;border-top:1px solid var(--rule);jus
 <p class="pubnote">* Equal contribution</p>
 <details open><summary>Conference (5)</summary>
 <article><div class="venue">ICLR 2027</div><div>
-<h3>Web2Earth</h3>
+<h3>Web2Earth: Extending Web Vision Foundation Models Across Remote Sensing Modalities</h3>
 <p class="authors"><strong>Sooyoung Yang</strong>*, Junghwan Park*, JaeWan Park, Darongsae Kwon, Myungjoo Kang</p>
 <p>Adapting a vision model trained on web images to read optical and radar satellite imagery.</p>
 </div></article>
 <article><div class="venue">WACV 2027</div><div>
-<h3>DiRT</h3>
-<p class="title">DINO-Guided Region–Text Alignment for Remote Sensing Image–Text Retrieval</p>
+<h3>DiRT: DINO-Guided Region–Text Alignment for Remote Sensing Image–Text Retrieval</h3>
 <p class="authors"><strong>Sooyoung Yang</strong>*, Seunghyun Gwak*, Myungjoo Kang</p>
 <p>Matching words to specific regions in a satellite image to help retrieve the right scene.</p>
 </div></article>
@@ -97,10 +95,9 @@ footer {margin:30px 0 0;padding:22px 0 35px;border-top:1px solid var(--rule);jus
 <p>Improving speaker verification across recording conditions without speaker labels or changes to the backbone.</p>
 </div></article>
 <article><div class="venue">ICCV 2025 · Highlight</div><div>
-<h3>DiffPS</h3>
-<p class="title">Leveraging Prior Knowledge of Diffusion Model for Person Search</p>
+<h3>Leveraging Prior Knowledge of Diffusion Model for Person Search</h3>
 <p class="authors">Giyeol Kim*, <strong>Sooyoung Yang</strong>*, Jihyong Oh, Myungjoo Kang, Chanho Eom</p>
-<p>Using features from a frozen diffusion model to find people in a scene and match them across images.</p>
+<p>DiffPS uses features from a frozen diffusion model to find people in a scene and match them across images.</p>
 </div></article>
 <article><div class="venue">ICCV Workshops 2023</div><div>
 <h3>Chest X-Ray Feature Pyramid Sum Model with Diseased Area Data Augmentation Method</h3>
