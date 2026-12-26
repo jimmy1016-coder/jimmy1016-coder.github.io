@@ -51,6 +51,8 @@ article {padding:22px 0 22px 22px;border-top:1px solid #dce1d5;display:grid;grid
 .venue {align-self:start;letter-spacing:.035em;padding-top:3px;color:var(--green)}
 h3 {font-size:27px;line-height:1.18;letter-spacing:-.035em}
 article p {color:var(--muted);margin-top:6px;font-size:15px;line-height:1.5}
+.pubnote, article .authors {font-size:13px;color:var(--muted)}
+.pubnote {margin:-10px 0 16px}
 article .title {color:var(--ink)}
 .empty {padding:0 0 20px;color:var(--muted)}
 footer {margin:30px 0 0;padding:22px 0 35px;border-top:1px solid var(--rule);justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
@@ -76,12 +78,48 @@ footer {margin:30px 0 0;padding:22px 0 35px;border-top:1px solid var(--rule);jus
 </section>
 <section class="pubs" id="publications" aria-labelledby="pub-title">
 <div class="pubhead"><h2 id="pub-title">Publications</h2></div>
-<details open><summary>Conference</summary>
-<article><div class="venue">ICLR 2027</div><div><h3>Web2Earth</h3><p>Adapting a vision model trained on web images to read optical and radar satellite imagery.</p></div></article>
-<article><div class="venue">WACV 2027</div><div><h3>DiRT</h3><p class="title">DINO-Guided Region–Text Alignment for Remote Sensing Image–Text Retrieval</p><p>Matching words to specific regions in a satellite image to help retrieve the right scene.</p></div></article>
-<article><div class="venue">ICCV 2025 · Highlight</div><div><h3>DiffPS</h3><p class="title">Leveraging Prior Knowledge of Diffusion Model for Person Search</p><p>Using features from a frozen diffusion model to find people in a scene and match them across images.</p></div></article>
+<p class="pubnote">* Equal contribution</p>
+<details open><summary>Conference (5)</summary>
+<article><div class="venue">ICLR 2027</div><div>
+<h3>Web2Earth</h3>
+<p>Adapting a vision model trained on web images to read optical and radar satellite imagery.</p>
+</div></article>
+<article><div class="venue">WACV 2027</div><div>
+<h3>DiRT</h3>
+<p class="title">DINO-Guided Region–Text Alignment for Remote Sensing Image–Text Retrieval</p>
+<p class="authors"><strong>Sooyoung Yang</strong>*, Seunghyun Gwak*, Myungjoo Kang</p>
+<p>Matching words to specific regions in a satellite image to help retrieve the right scene.</p>
+</div></article>
+<article><div class="venue">Interspeech 2026</div><div>
+<h3>Revisiting Label-Free Speaker Embedding Enhancement with vMF Profile Likelihood</h3>
+<p class="authors">Seunghwan Kim, Jinyong Kim, <strong>Sooyoung Yang</strong>, Youngjin Ko, Myungjoo Kang</p>
+<p>Improving speaker verification across recording conditions without speaker labels or changes to the backbone.</p>
+</div></article>
+<article><div class="venue">ICCV 2025 · Highlight</div><div>
+<h3>DiffPS</h3>
+<p class="title">Leveraging Prior Knowledge of Diffusion Model for Person Search</p>
+<p class="authors">Giyeol Kim*, <strong>Sooyoung Yang</strong>*, Jihyong Oh, Myungjoo Kang, Chanho Eom</p>
+<p>Using features from a frozen diffusion model to find people in a scene and match them across images.</p>
+</div></article>
+<article><div class="venue">ICCV Workshops 2023</div><div>
+<h3>Chest X-Ray Feature Pyramid Sum Model with Diseased Area Data Augmentation Method</h3>
+<p class="authors">Changhyun Kim, Giyeol Kim, <strong>Sooyoung Yang</strong>, Hyunsu Kim, Sangyool Lee, Hansu Cho</p>
+<p>Combining features at different scales and augmenting diseased regions to classify multiple findings in chest X-rays.</p>
+</div></article>
 </details>
-<details><summary>Journal</summary><p class="empty">No journal papers listed here yet.</p></details>
+<details open><summary>Journal (2)</summary>
+<article><div class="venue">IEEE Transactions on Geoscience and Remote Sensing · 2026</div><div>
+<h3>SFSR</h3>
+<p class="title">Spectral Fusion Super-Resolution for Multisensor Remote Sensing With Degraded References</p>
+<p class="authors">Seunghyun Gwak*, <strong>Sooyoung Yang</strong>*, Myungjoo Kang</p>
+<p>Using a diffusion model to sharpen satellite images even when a reference from another sensor is blurry or misaligned.</p>
+</div></article>
+<article><div class="venue">Biomedical Engineering Letters · 2025</div><div>
+<h3>Efficient sparse-view medical image classification for low radiation and rapid COVID-19 diagnosis</h3>
+<p class="authors">Seunghyun Gwak*, <strong>Sooyoung Yang</strong>*, Heawon Jeong, Junhu Park, Myungjoo Kang</p>
+<p>Classifying sparse-view CT projections directly, without first reconstructing a full CT image.</p>
+</div></article>
+</details>
 <details><summary>Under Review</summary><p class="empty">No manuscripts listed here yet.</p></details>
 </section>
 </main>
