@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f9f9f3">
+<meta name="description" content="SooyoungYang is a fourth-year AI researcher at Seoul National University studying the features that foundation models learn and how they transfer across tasks and modalities.">
+<title>SooyoungYang · AI Research</title>
+<style>
+:root { --paper:#f9f9f3; --ink:#192e27; --muted:#526259; --rule:#c9cec2; --green:#214d3e; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,SFMono-Regular,Consolas,monospace; }
+* {box-sizing:border-box}
+html {scroll-behavior:smooth;scroll-padding-top:24px}
+body {margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,sans-serif}
+a {color:inherit;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible {outline:3px solid #538151;outline-offset:5px}
+.wrap {max-width:1220px;padding:0 clamp(20px,5vw,76px);margin:auto}
+header,nav,.links,.pubhead,footer {display:flex;align-items:center}
+header {height:78px;border-bottom:1px solid var(--rule);justify-content:space-between}
+.brand {width:40px;height:40px;display:grid;place-items:center;background:var(--green);color:var(--paper);border-radius:50%;font:italic 23px var(--serif);letter-spacing:-3px;text-decoration:none;padding-right:3px}
+nav,.links {gap:clamp(14px,2.4vw,32px)}
+nav a,.links a {font-weight:530;font-size:14px;text-decoration:none}
+nav a:hover,.links a:hover {text-decoration:underline}
+.hero {display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5.5vw,85px);padding:clamp(45px,6vw,80px) 0;align-items:center}
+.kicker,.venue,.keywords {font:12px/1.55 var(--mono);color:var(--muted)}
+.kicker {letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px}
+h1,h2,h3,p {margin:0}
+h1,h2,h3 {font-family:var(--serif);font-weight:400}
+h1 {font-size:clamp(44px,5.8vw,83px);letter-spacing:-.065em;line-height:1.05;margin-bottom:20px}
+h1 em {font-weight:normal;color:var(--green)}
+.intro {font:clamp(19px,1.65vw,24px)/1.4 var(--serif);max-width:37ch}
+.bio {margin:18px 0;color:var(--muted);max-width:55ch;line-height:1.65}
+.keywords {display:flex;flex-wrap:wrap;gap:6px 15px;list-style:none;margin:0;padding:0}
+.keywords li::before {content:'#';color:#69826b}
+.links {margin-top:25px;flex-wrap:wrap;row-gap:8px}
+.links a {border-bottom:1px solid #9aaa9d;padding-bottom:3px}
+.hero > * {min-width:0}
+.art {margin:0;overflow:hidden;position:relative;aspect-ratio:1.19;background-color:#183f36;background-image:radial-gradient(#adcaa630 1px,transparent 1px);background-size:14px 14px;border-radius:3px;color:#e1e9c6}
+.art canvas {position:absolute;inset:0;width:100%;height:100%;display:block}
+.art figcaption {position:absolute;bottom:16px;left:20px;font:italic 16px var(--serif)}
+.art::after {content:'+';position:absolute;right:17px;bottom:12px;color:#adbf96;font:20px var(--mono)}
+section.pubs {border-top:1px solid var(--rule);padding:38px 0 0}
+.pubhead {justify-content:space-between;margin-bottom:24px}
+h2 {font-size:clamp(36px,4vw,51px);letter-spacing:-.055em;line-height:1.15}
+details {border-top:1px solid var(--rule)}
+summary {display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;padding:16px 0;color:var(--green);font-weight:600}
+summary::-webkit-details-marker {display:none}
+summary::after {content:'+';margin-left:auto;font:20px var(--mono)}
+details[open] > summary::after {content:'−'}
+summary:hover {color:#39723d}
+article {padding:22px 0 22px 22px;border-top:1px solid #dce1d5;display:grid;grid-template-columns:142px 1fr;gap:12px}
+.venue {align-self:start;letter-spacing:.035em;padding-top:3px;color:var(--green)}
+h3 {font-size:27px;line-height:1.18;letter-spacing:-.035em}
+article p {color:var(--muted);margin-top:6px;font-size:15px;line-height:1.5}
+article .title {color:var(--ink)}
+.empty {padding:0 0 20px;color:var(--muted)}
+footer {margin:30px 0 0;padding:22px 0 35px;border-top:1px solid var(--rule);justify-content:space-between;gap:12px;font-size:13px;color:var(--muted)}
+@media(max-width:780px) {.hero {grid-template-columns:1fr;gap:30px}.art {aspect-ratio:2.6}.intro,.bio {max-width:62ch}}
+@media(max-width:520px) {header {height:64px}.hero {padding:35px 0}.art {aspect-ratio:1.85}article {display:block;padding:17px 0 20px}.venue {margin-bottom:7px}.kicker {font-size:11px}.links {column-gap:18px}footer {flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a href="#about" class="brand" aria-label="SooyoungYang, about">Sy</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#publications">Publications</a></nav></header>
+<main>
+<section class="hero" id="about" aria-labelledby="name">
+<div>
+<p class="kicker">AI research · Seoul National University</p>
+<h1 id="name">Sooyoung<em>Yang</em></h1>
+<p class="intro">Hi, I’m Sooyoung, a fourth-year student in the integrated MS–PhD program at SNU’s IPAI.</p>
+<p class="bio">I’m curious about the features hidden inside foundation models and how we can use them for new tasks. I believe models trained on different modalities will eventually connect, and I want to understand what makes those connections possible.</p>
+<ul class="keywords" aria-label="Research interests"><li>Representation learning</li><li>Foundation models</li><li>Multimodal learning</li></ul>
+<div class="links"><a href="https://scholar.google.com/citations?user=EwoTOkEAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a><a href="mailto:jimmy1016@snu.ac.kr">jimmy1016@snu.ac.kr</a></div>
+</div>
+<figure class="art"><canvas aria-hidden="true"></canvas><figcaption>A sketch of feature space</figcaption></figure>
+</section>
+<section class="pubs" id="publications" aria-labelledby="pub-title">
+<div class="pubhead"><h2 id="pub-title">Publications</h2></div>
+<details open><summary>Conference</summary>
+<article><div class="venue">ICLR 2027</div><div><h3>Web2Earth</h3><p>Adapting a vision model trained on web images to read optical and radar satellite imagery.</p></div></article>
+<article><div class="venue">WACV 2027</div><div><h3>DiRT</h3><p class="title">DINO-Guided Region–Text Alignment for Remote Sensing Image–Text Retrieval</p><p>Matching words to specific regions in a satellite image to help retrieve the right scene.</p></div></article>
+<article><div class="venue">ICCV 2025 · Highlight</div><div><h3>DiffPS</h3><p class="title">Leveraging Prior Knowledge of Diffusion Model for Person Search</p><p>Using features from a frozen diffusion model to find people in a scene and match them across images.</p></div></article>
+</details>
+<details><summary>Journal</summary><p class="empty">No journal papers listed here yet.</p></details>
+<details><summary>Under Review</summary><p class="empty">No manuscripts listed here yet.</p></details>
+</section>
+</main>
+<footer><span>SooyoungYang · SNU IPAI</span><a href="#about">Back to top ↑</a></footer>
+</div>
+<script>
+const canvas = document.querySelector('canvas');
+const ctx = canvas.getContext('2d');
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+let phase = 0;
+let frame = 0;
+function draw() {
+  const {width, height} = canvas.getBoundingClientRect();
+  const ratio = Math.min(devicePixelRatio || 1, 2);
+  if (canvas.width !== Math.round(width * ratio) || canvas.height !== Math.round(height * ratio)) {
+    canvas.width = Math.round(width * ratio);
+    canvas.height = Math.round(height * ratio);
+  }
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  const plotHeight = Math.min(height, width * 0.84);
+  const plotWidth = Math.min(width, height * 1.8);
+  // Project a smooth mesh into the plane, painting the far edge first.
+  for (let row = 0; row <= 66; row++) {
+    const v = row / 66;
+    ctx.beginPath();
+    for (let col = 0; col <= 110; col++) {
+      const u = col / 110;
+      const peak = (x, y, spread) => Math.exp(-((u-x)**2 + (v-y)**2) / spread);
+      const z = 0.68*peak(0.37,0.34,0.036) + 0.47*peak(0.73,0.62,0.033)
+              - 0.26*peak(0.30,0.82,0.052) + 0.039*Math.sin(9*u + 5*v + phase);
+      const x = width/2 + plotWidth*(0.72*(u-0.5) + 0.22*(v-0.5));
+      const y = height*0.56 + plotHeight*(0.46*(v-0.5) - 0.20*(u-0.5) - 0.59*z);
+      if (col === 0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+    }
+    ctx.strokeStyle = 'hsla(' + (66+v*63) + ',45%,' + (76-v*8) + '%,' + (0.85-v*0.19) + ')';
+    ctx.lineWidth = row % 6 === 0 ? 1.35 : 0.78;
+    ctx.stroke();
+  }
+}
+function animate(start) {
+  cancelAnimationFrame(frame);
+  function tick(now) {
+    const t = Math.min(1, (now-start)/3900);
+    phase = 1.9*(1-Math.cos(Math.PI*t))/2;
+    draw();
+    if (t < 1) frame = requestAnimationFrame(tick);
+  }
+  if (motion.matches) {phase=0;draw();} else {frame=requestAnimationFrame(tick);}
+}
+if (ctx) {
+  new ResizeObserver(draw).observe(canvas);
+  motion.addEventListener('change', () => animate(performance.now()));
+  animate(performance.now());
+}
+</script>
+</body>
+</html>
