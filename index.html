@@ -58,9 +58,11 @@ article:target h3 {color:var(--accent)}
 @media(max-width:655px) {
   .news {grid-template-columns:minmax(0,1fr)}
 }
-.pubs {border-top:1px solid var(--border);padding-top:32px}
+.pubs,.projects {border-top:1px solid var(--border);padding-top:32px}
 .pubhead {margin-bottom:18px}
-.pubhead h2 {font:400 clamp(34px,4vw,48px)/1.1 var(--serif);letter-spacing:-.045em}
+.pubhead h2,.projects h2 {font:400 clamp(34px,4vw,48px)/1.1 var(--serif);letter-spacing:-.045em}
+.projects {margin-top:22px}
+.projects article {border-top:0;padding:15px 0 4px}
 .pubnote {margin:0 0 15px;color:var(--muted);font-size:13px}
 details {border-top:1px solid var(--border)}
 summary {display:flex;align-items:center;gap:12px;padding:15px 0;color:var(--text);cursor:pointer;list-style:none;font-size:15px;font-weight:620}
@@ -104,12 +106,12 @@ footer {display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margi
 </head>
 <body>
 <div class="wrap">
-<header class="site-header"><a href="#about" class="brand" aria-label="SooyoungYang, about">Sy</a><nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#contact">Contact</a></nav></header>
+<header class="site-header"><a href="#about" class="brand" aria-label="SooyoungYang, about">Sy</a><nav class="site-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></header>
 <main>
 <section class="hero" id="about" aria-labelledby="name">
 <div>
 <h1 id="name">Sooyoung<em>Yang</em></h1>
-<p class="affiliation">Fourth-year MS–PhD student · Seoul National University (IPAI)</p>
+<p class="affiliation">Fourth-year MS–PhD student · Seoul National University (GSAI)</p>
 <p class="advisor"><a href="https://ncia.snu.ac.kr/">NCIA Lab</a> · Advised by Prof. Myungjoo Kang</p>
 <section class="research" aria-labelledby="research-title">
 <h2 id="research-title">Research</h2>
@@ -234,6 +236,15 @@ footer {display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margi
 </details>
 <details><summary>Under Review</summary><p class="empty">No manuscripts listed here yet.</p></details>
 </section>
+<section class="projects" id="projects" aria-labelledby="projects-title">
+<h2 id="projects-title">Projects</h2>
+<article>
+<div>
+<div class="venue">Research contributor · <time datetime="2024-09">Sep 2024</time> – Present</div>
+<h3>Development of an Ultra-High-Resolution Electro-Optical Payload for a Small Satellite Using Multi-Camera Synthetic Imaging</h3>
+</div>
+</article>
+</section>
 </main>
 <dialog class="figure-dialog" aria-labelledby="figure-title">
 <div class="figure-bar"><span id="figure-title">Paper figure</span><form method="dialog"><button autofocus>Close</button></form></div>
@@ -241,7 +252,7 @@ footer {display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margi
 <p class="figure-credit"><a>Figure source</a><span hidden> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></p>
 </dialog>
 
-<footer><span>SooyoungYang · SNU IPAI</span><a href="#about">Back to top ↑</a></footer>
+<footer><span>SooyoungYang · SNU GSAI</span><a href="#about">Back to top ↑</a></footer>
 </div>
 <script>
 document.querySelectorAll('.news a').forEach(link => {
