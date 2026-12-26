@@ -64,6 +64,7 @@ article:target h3 {color:var(--accent)}
 .projects {margin-top:22px}
 .projects article {border-top:0;padding:15px 0 4px}
 .pubnote {margin:0 0 15px;color:var(--muted);font-size:13px}
+.review-list {display:grid;gap:5px;margin:0;padding:0 0 16px;list-style:none;color:var(--muted);font-size:14px;line-height:1.55}
 details {border-top:1px solid var(--border)}
 summary {display:flex;align-items:center;gap:12px;padding:15px 0;color:var(--text);cursor:pointer;list-style:none;font-size:15px;font-weight:620}
 summary::-webkit-details-marker {display:none}
@@ -208,7 +209,7 @@ footer {display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margi
 </div>
 </article>
 </details>
-<details open><summary>Journal (2)</summary>
+<details><summary>Journal (2)</summary>
 <article>
 <div>
 <div class="venue">IEEE Transactions on Geoscience and Remote Sensing · 2026</div>
@@ -231,11 +232,13 @@ footer {display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margi
 </button>
 </article>
 </details>
-<details open><summary>Under Review (4)</summary>
-<article><h3>Learning Transferable Edit Policies for Composed Image Retrieval</h3></article>
-<article><h3>APT-SAM: Training-Free Adaptation of SAM2 for Video Polyp Segmentation</h3></article>
-<article><h3>Reference-Conditioned Optical Transfer Function Estimation from Remote Sensing Imagery</h3></article>
-<article><h3>PURL: Pairwise Unlearning for Noisy Correspondences in Contrastive Speaker Verification</h3></article>
+<details><summary>Under Review (4)</summary>
+<ul class="review-list" role="list">
+<li>Learning Transferable Edit Policies for Composed Image Retrieval</li>
+<li>APT-SAM: Training-Free Adaptation of SAM2 for Video Polyp Segmentation</li>
+<li>Reference-Conditioned Optical Transfer Function Estimation from Remote Sensing Imagery</li>
+<li>PURL: Pairwise Unlearning for Noisy Correspondences in Contrastive Speaker Verification</li>
+</ul>
 </details>
 </section>
 <section class="projects" id="projects" aria-labelledby="projects-title">
